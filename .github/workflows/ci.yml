@@ -44,7 +44,8 @@ jobs:
 
   python-quality:
     name: Python ${{ matrix.python-version }}
-    runs-on: ubuntu-latest
+    # Python 3.9 is not available on Ubuntu 26.04; keep the supported test runner explicit.
+    runs-on: ${{ matrix.python-version == '3.9' && 'ubuntu-24.04' || 'ubuntu-latest' }}
     timeout-minutes: 10
     permissions:
       contents: read

@@ -24,7 +24,7 @@ bibliography: paper.bib
 
 # Summary
 
-Claude Code for Social Scientists is a bilingual open educational resource and research workflow toolkit for researchers in psychology, sociology, education, public health, communication, political science, anthropology, and adjacent fields. It teaches safe and methodologically explicit use of agentic computing while providing installable skills for Claude Code and Codex. The resource is authored and maintained by a clinical psychologist and postdoctoral researcher who uses agentic tools in research, teaching, scholarly writing, and open science work.
+Claude Code for Social Scientists is a bilingual open educational resource and research workflow toolkit for researchers in psychology, sociology, education, public health, communication, political science, anthropology, and adjacent fields. It teaches safe and methodologically explicit use of agentic computing while providing installable skills for Claude Code and Codex. The resource is authored and maintained by a clinical psychologist and doctoral researcher at Marmara University who uses agentic tools in research, teaching, scholarly writing, and open science work.
 
 Version 5.0.0 contains thirty three released booklets in Turkish and English, sixty six language files across fourteen categories, and thirty two companion skills. The disclosed booklet metadata contains 566 verified citation declarations and zero fabricated citation declarations. The count represents declarations across language files rather than unique sources. Prose and instructional content are licensed under Creative Commons Attribution NonCommercial ShareAlike 4.0, while installer code, validators, renderers, and configuration are licensed under Apache 2.0.
 

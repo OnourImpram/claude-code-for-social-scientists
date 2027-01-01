@@ -9,7 +9,7 @@
 
 Sosyal bilimcilerin Claude Code ve Codex kullanırken araştırmayı sıradan komut yazımına indirgememesi için geliştirilmiş iki dilli, açık bir platformdur. Türkçe ve İngilizce bir eğitim programını, doğrulanmış beceri kütüphanesini, güvenli istemci kurulum aracını ve kanıta dayalı araştırma iş akışlarını düzenleyen Sosyal Bilimci Ajan sözleşmesini bir araya getirir.
 
-Proje, klinik psikolog, doktora sonrası araştırmacı ve yapay zekâ araştırmacısı Onour Impram tarafından oluşturulmakta ve sürdürülmektedir. İngilizce merkezli akademik altyapının hem içinde hem dışında çalışan araştırmacılar için tasarlanmıştır. Araştırma, öğretim, klinik gizlilik, açık bilim ve bölgesel erişim koşullarını gerçek çalışma sınırları olarak ele alır.
+Proje, klinik psikolog, Marmara Üniversitesi doktora araştırmacısı ve yapay zekâ araştırmacısı Onour Impram tarafından oluşturulmakta ve sürdürülmektedir. İngilizce merkezli akademik altyapının hem içinde hem dışında çalışan araştırmacılar için tasarlanmıştır. Araştırma, öğretim, klinik gizlilik, açık bilim ve bölgesel erişim koşullarını gerçek çalışma sınırları olarak ele alır.
 
 > **Güncel sürüm gerçekleri, v5.0.0.** Otuz üç yayımlanmış kitapçık, Türkçe ve İngilizce toplam altmış altı dil dosyası, on dört kategori ve otuz iki gözden geçirilmiş beceri bulunmaktadır. Kitapçık üstverilerinde 566 doğrulanmış atıf beyanı ve sıfır uydurma atıf beyanı yer alır. Bu sayı benzersiz kaynak sayısı değildir. Sürüm gerçeklerinin tek makinece okunabilir kaynağı [`meta/release.json`](./meta/release.json) dosyasıdır. `scripts/validate-release-truth.mjs` bu bilgileri depo yapısından yeniden türeterek denetler.
 

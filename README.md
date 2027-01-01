@@ -47,7 +47,7 @@ social-cc install --project    # copies the 32 skills into ./.claude/skills
 
 The counts on this page come from the build rather than from typing, and a booklet that declares a fabricated citation fails that build. What each check covers, and what it does not, is in [How the claims are checked](#how-the-claims-are-checked).
 
-Created and maintained by Onour Impram, a clinical psychologist, postdoctoral researcher, and artificial intelligence researcher. The project is designed for researchers inside and outside English dominant academic infrastructure and is grounded in real research, teaching, clinical, and open science constraints.
+Created and maintained by Onour Impram, a clinical psychologist, doctoral researcher at Marmara University, and artificial intelligence researcher. The project is designed for researchers inside and outside English dominant academic infrastructure and is grounded in real research, teaching, clinical, and open science constraints.
 
 ## Scope and limits
 
